@@ -26,4 +26,6 @@ If the guide is in review by others, or has been posted in the thread under the 
 
 Once you do this, you're done! The content should be live on the site shortly thereafter.
 
-The workflow page showing the status of all content on the site can be accessed [here](https://guides.xivresources.com/admin/#/workflow), for those with access, and shows the state of content in the works on the site.
+The workflow page showing the status of all content on the site can be accessed [here](https://guides.xivresources.com/admin/#/workflow), for those with access, and shows the state of content in the works on the site. This interface should look something like the following:
+
+![Editing workflow interface](https://i.imgur.com/26sBVZF.png)
