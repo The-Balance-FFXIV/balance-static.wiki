@@ -24,7 +24,7 @@ The interface mentioned will look like this:
 
 **The site will be using AP Style for the articles.** A simple guide to AP style can be located [here](https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/ap_style.html). The highlights that will most likely be relevant for our uses are as follows:
 
-* Ordinal numbers are _spelled out_ for numbers one through ten. Numbers higher than this will use 10th, 11th, etc. The exception to this, for our use, will be when the number is referring to a potency, or a gauge gain. Things such as "this gives you 1 charge", should still be changed.
+* Ordinal numbers are _spelled out_ for numbers one through ten. Numbers higher than this will use 10th, 11th, etc. The exception to this, for our use, will be when the number is referring to a potency, or a gauge gain, in addition to referring to GCDs, as phrasing such as "5th GCD" is more familiar to a majority of readers than "fifth GCD". Things such as "this gives you 1 charge", should still be changed.
 * AP style dictates to use the Oxford comma when it is necessary to avoid confusion, and to avoid using it in situations beyond this. Ultimately, this isn't a massive deal for our own use, but it's best to try to be uniform from a stylistic perspective.
 * Figures should always be used for ages. This includes for expansions. For example, say: "Heavensward, the **6-year-old** expansion from Square Enix".
 * Unless an abbreviation is exceptionally common (think DPS), the first use of an abbreviation should be spelled out. This includes the abbreviation for jobs. Subsequent uses can utilize the abbreviation in question.
