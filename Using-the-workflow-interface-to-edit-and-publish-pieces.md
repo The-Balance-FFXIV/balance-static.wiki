@@ -28,5 +28,6 @@ The interface mentioned will look like this:
 * AP style dictates to use the Oxford comma when it is necessary to avoid confusion, and to avoid using it in situations beyond this. Ultimately, this isn't a massive deal for our own use, but it's best to try to be uniform from a stylistic perspective.
 * Figures should always be used for ages. This includes for expansions. For example, say: "Heavensward, the **6-year-old** expansion from Square Enix".
 * Unless an abbreviation is exceptionally common (think DPS), the first use of an abbreviation should be spelled out. This includes the abbreviation for jobs. Subsequent uses can utilize the abbreviation in question.
+* Abbreviations should be capitalized in a uniform manner. (E12S/O3S, oGCD, GCD, DPS, SkS, SpS, etc.)
 
 As always, there's more at the link, and I highly recommend reading it. These are just highlights that will likely be the most common points of reference for a website such as the Balance. If you have any questions about this, please ask either myself or one of the other content reviewers in the channel to ensure we've got the correct answer before pushing a piece live.
