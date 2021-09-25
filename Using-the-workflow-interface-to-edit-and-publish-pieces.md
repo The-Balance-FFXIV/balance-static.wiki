@@ -6,11 +6,13 @@ Using the admin interface to interact with content published and made by the res
 
 ![Workflow interface](https://i.imgur.com/urHcZcr.png) 
 
-3. Once you've accessed this page, articles will show as either "Draft", "In Review", or "Ready". Documents in the "Drafts" status are still being worked on. You _could_ edit them if you wanted to, but this status typically denotes that the content within is subject to change at any time, and thus it generally isn't worth spending too much energy on doing so at this point.
+3. Once you've accessed this page, articles will show as either "Draft", "In Review", or "Ready". Documents in the "Drafts" status are still being worked on. You _could_ edit them if you wanted to, but this status typically denotes that the content within is subject to change at any time, and thus it generally isn't worth spending too much energy on doing so at this point. This is also where articles that people porting guides should put guides they are currently working on.
 
-Documents in the "In Review" status are documents that the author has completed, but are either being reviewed by others in that job's staff, or are being looked at for review or feedback in general. It's worth beginning to take a peek at these documents at this point, as it's unlikely (though not impossible) that the entire structure or content of the document will change at this point.
+Documents in the "In Review" status are documents that the author has completed and are pieces that are ready for editing  It's worth beginning to take a peek at these documents at this point, as it's unlikely (though not impossible) that the entire structure or content of the document will change at this point.
 
-Lastly, pieces that are in the "Ready" status within the Workflow interface are pieces that are ready to be reviewed, edited and pushed to published status once done. As a general rule, you should be contacting either the author themselves or someone on that job's staff before making any content-related change to the guide, with the exception of if you're helping to edit and are also on the job's staff. We want to avoid making corrections that we _think_ are right without being intimately familiar with the job ourselves.
+Lastly, pieces that are in the "Ready" status within the Workflow interface are pieces that are ready to be pushed to published status once a lead is done reviewing the piece one final time. 
+
+As a general rule, you should be contacting either the author themselves or someone on that job's staff before making any content-related change to the guide, with the exception of if you're helping to edit and are also on the job's staff. We want to avoid making corrections that we _think_ are right without being intimately familiar with the job ourselves.
 
 The interface mentioned will look like this:
 
@@ -31,6 +33,7 @@ The interface mentioned will look like this:
 * Abbreviations should be capitalized in a uniform manner. (E12S/O3S, oGCD, GCD, DPS, SkS, SpS, etc.)
 * Phases should be capitalized. "Phase 1, Phase 2", etc.
 * Names of enemy attacks should be capitalized as well. (Gaols, Fury's Fourteen, etc.)
+* Names of difficulties (Savage, Ultimate, Unreal, etc.) should be capitalized.
 * Status effects and the like should only be capitalized in situations where you're referring to the debuff itself. Specifically referring to Vulnerability Up as a status should be capitalized. Generally saying there's a vulnerability up effect should not. 
 
 As always, there's more at the link, and I highly recommend reading it. These are just highlights that will likely be the most common points of reference for a website such as the Balance. If you have any questions about this, please ask either myself or one of the other content reviewers in the channel to ensure we've got the correct answer before pushing a piece live.
