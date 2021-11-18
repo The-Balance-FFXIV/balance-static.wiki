@@ -31,7 +31,7 @@ The interface mentioned will look like this:
 * Figures should always be used for ages. This includes for expansions. For example, say: "Heavensward, the **6-year-old** expansion from Square Enix".
 * Unless an abbreviation is exceptionally common (think DPS), the first use of an abbreviation should be spelled out. This includes the abbreviation for jobs. Subsequent uses can utilize the abbreviation in question.
 * Abbreviations should be capitalized in a uniform manner. (E12S/O3S, oGCD, GCD, DPS, SkS, SpS, etc.)
-* Phases should be capitalized. "Phase 1, Phase 2", etc.
+* Phases should be capitalized. "Phase One, Phase Two", etc.
 * Names of enemy attacks should be capitalized as well. (Gaols, Fury's Fourteen, etc.)
 * Names of difficulties (Savage, Ultimate, Unreal, etc.) should be capitalized.
 * Status effects and the like should only be capitalized in situations where you're referring to the debuff itself. Specifically referring to Vulnerability Up as a status should be capitalized. Generally saying there's a vulnerability up effect should not. 
