@@ -1,6 +1,6 @@
 Once you've spoken to Nono to get access to the organization on GitHub (you will need to check your email in order to gain access), the admin interface is rather straightforward to use. This page will gave a step-by-step on how to use the interface, providing pictures where available.
 
-1) Sign in to the admin interface [here](https://guides.xivresources.com/admin).
+1) Sign in to the admin interface [here](https://www.thebalanceffxiv.com/admin).
 
 2) Click on the section your guide will belong to on the left-hand navigation bar, then click "New" in the top right of the panel to start a post. 
 
