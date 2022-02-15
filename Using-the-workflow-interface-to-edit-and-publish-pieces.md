@@ -1,6 +1,6 @@
 Using the admin interface to interact with content published and made by the respective job staffs on the Balance website is a relatively straightforward process. The following document aims to explain and show how to use this process to guide you through editing pieces that are ready for it -- walking you through the process, the states a document can be in when it comes to the Workflow page, and how to publish a page.
 
-1. Access the admin interface [here](https://guides.xivresources.com/admin), using the GitHub account that you were invited to the project with.
+1. Access the admin interface [here](https://www.thebalanceffxiv.com/admin/#/workflow), using the GitHub account that you were invited to the project with.
 
 2. Click on the "Workflow" link at the top of the page. This will lead you to a page that lists each of the documents currently in the works for the site, and the respective statuses they have assigned to them by either their writer or the review staff.
 
