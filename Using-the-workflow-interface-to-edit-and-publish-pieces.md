@@ -18,7 +18,9 @@ The interface mentioned will look like this:
 
 ![Editorial Workflow Page](https://i.imgur.com/BNgu2ET.png)
 
-4. Once this is done and the piece is ready to go live, you can push it to a live page by locating the Publish button in the top-right of the page. Clicking "Publish Now" will push the piece live on the website in a short period of time after. You're done!
+4. Once this is done and the piece is ready to go live, you can push it to a live page by locating the Publish button in the top-right of the page. Clicking "Publish Now" will push the piece live on the website in a short period of time after. You're done! 
+
+Note: If you are not a lead, you probably will not be using this much. Ping one to get things published immediately or immediately after review by the editing team. 
 
 ![How to publish](https://camo.githubusercontent.com/bb911b305d857aa4a81e270d6bf21f0b11865481150188f376ab3d3aad0bb8ca/68747470733a2f2f692e696d6775722e636f6d2f536a6f70426d4f2e706e67)
 
