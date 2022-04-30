@@ -8,7 +8,7 @@ Using the admin interface to interact with content published and made by the res
 
 3. Once you've accessed this page, articles will show as either "Draft", "In Review", or "Ready". Documents in the "Drafts" status are still being worked on. You _could_ edit them if you wanted to, but this status typically denotes that the content within is subject to change at any time, and thus it generally isn't worth spending too much energy on doing so at this point. This is also where articles that people porting guides should put guides they are currently working on.
 
-Documents in the "In Review" status are documents that the author has completed and are pieces that are ready for editing  It's worth beginning to take a peek at these documents at this point, as it's unlikely (though not impossible) that the entire structure or content of the document will change at this point.
+Documents in the "In Review" status are documents that the author has completed and are pieces that are ready for editing. It's worth beginning to take a peek at these documents at this point, as it's unlikely (though not impossible) that the entire structure or content of the document will change at this point.
 
 Lastly, pieces that are in the "Ready" status within the Workflow interface are pieces that are ready to be pushed to published status once a lead is done reviewing the piece one final time. 
 
